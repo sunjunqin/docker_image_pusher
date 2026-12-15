@@ -1,5 +1,5 @@
-neosmemo/memos
-#rustdesk/rustdesk-server
+#neosmemo/memos
+rustdesk/rustdesk-server
 #openresty/openresty
 #mysql:8.1.0
 #sonatype/nexus3
